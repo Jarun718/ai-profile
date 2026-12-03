@@ -1,6 +1,6 @@
 # PROJECTS.md — 正在进行的项目及其进展
 
-只含未完结的项目；已完结的移入 MEMORY.md“已完结事项”，过期、不再提的移入 MEMORY.md“已定的事”。
+只含未完结的项目；已完结的、过期不再提的，移入 scenes/history-decisions.md。
 
 ## 1. 直播声卡选购【等他提起】
 

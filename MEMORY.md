@@ -33,17 +33,18 @@
 
 | 场景文件 | 存放路径 | 什么时候读取 |
 |---|---|---|
-| 个人背景与学业 | `~/memory/scenes/profile-school.md` | 涉及身份、班级、课程、同学、老师、设备、学业安排时 |
-| 交互偏好与红线 | `~/memory/scenes/preferences-rules.md` | 回答风格、称呼、天气、提醒、禁忌和协作方式需要对齐时 |
-| 目标与健康 | `~/memory/scenes/goals-health.md` | 四级、减肥、睡眠、健康趋势或相关提醒任务时 |
-| 工作与兼职 | `~/memory/scenes/work-parttime.md` | 瑞幸班次、工时、店长沟通、兼职待确认事项时 |
-| 艺术创作与音乐 | `~/memory/scenes/music-creation.md` | 萨克斯、乐谱、Sibelius、编曲、AI 图片/视频/漫剧创作时 |
-| 购物、礼物与消费 | `~/memory/scenes/shopping-gifts.md` | 商品对比、礼物选购、预算、订阅、银行卡消费相关时 |
-| 设备、网络与技术排障 | `~/memory/scenes/device-tech.md` | Windows、手机、手表、网络代理、软件、游戏设置、报错排查时 |
-| 历史决定与已完结事项 | `~/memory/scenes/history-decisions.md` | 判断某任务是否已取消、已完结、已归档，避免重复推进时 |
-| 定时任务口径 | `~/memory/scenes/scheduled-tasks.md` | 晨报、课前提醒、睡眠小结、GitHub 同步、监控任务的规则核对时 |
+| 个人背景与学业 | `scenes/profile-school.md` | 涉及身份、班级、课程、同学、老师、设备、学业安排时 |
+| 交互偏好与红线 | `scenes/preferences-rules.md` | 回答风格、称呼、天气、提醒、禁忌和协作方式需要对齐时 |
+| 目标与健康 | `scenes/goals-health.md` | 四级、减肥、睡眠、健康趋势或相关提醒任务时 |
+| 工作与兼职 | `scenes/work-parttime.md` | 瑞幸班次、工时、店长沟通、兼职待确认事项时 |
+| 艺术创作与音乐 | `scenes/music-creation.md` | 萨克斯、乐谱、Sibelius、编曲、AI 图片/视频/漫剧创作时 |
+| 购物、礼物与消费 | `scenes/shopping-gifts.md` | 商品对比、礼物选购、预算、订阅、银行卡消费相关时 |
+| 设备、网络与技术排障 | `scenes/device-tech.md` | Windows、手机、手表、网络代理、软件、游戏设置、报错排查时 |
+| 历史决定与已完结事项 | `scenes/history-decisions.md` | 判断某任务是否已取消、已完结、已归档，避免重复推进时 |
+| 定时任务口径 | `scenes/scheduled-tasks.md` | 晨报、课前提醒、睡眠小结、GitHub 同步、监控任务的规则核对时 |
 
 ## 三、读取规则
 1. 新任务开始先读本文件索引。
 2. 按当前任务主题打开对应场景文件；跨主题时读取相关多个文件。
 3. 新事实、偏好、决定、目标变化、项目进展先归入对应场景文件；敏感信息只留本地，不写入公开仓库。
+4. 旧版平铺文件 PROFILE.md、PREFERENCES.md、GOALS.md 已冻结，只读不写；对应内容写 scenes/ 下的文件。
