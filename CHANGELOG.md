@@ -19,4 +19,8 @@
 
 ## 2026-12-06
 - scenes/scheduled-tasks.md 更新 GitHub 记忆同步分工：豆包 21:50 准备、22:00 推送准备好的内容，当晚不重复推、22:15 后不自行补推；Muse 22:15 准备、22:30 再推。
+- Muse 夜间同步：每晚 22:30 推送改为直接推、无须确认卡，head 不一致仍停下不推；AI_INSTRUCTIONS 共用协议文字待确认未改。
+- Muse 夜间同步：周五 20:00 任务改成 GitHub 仓库体检与直接优化（直接改直接推，硬约束见 scenes/scheduled-tasks.md）；每周记忆体检取消。
+- Muse 夜间同步：每小时日历与提醒事项静默同步的汇报口径（连续 24 次取不到才报、快照超 3 小时加“以手机日历为准”）。
+- Muse 夜间同步：电脑控制查证（仅 Chrome 扩展官方路、原生 Windows 应用未发布）记入 scenes/device-tech.md；记忆 bank/ 噪音接受记入 scenes/history-decisions.md。
 - 未写入密码、证件号、银行卡等敏感信息。
