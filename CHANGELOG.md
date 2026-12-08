@@ -39,3 +39,8 @@
 ## 2026-12-08
 - scenes/work-parttime.md 追加瑞幸门店仪容要求：上班不可美甲、不可涂指甲油（含透明护甲油）、不戴假指甲；来源为外部招聘资料，以所在门店店长要求为准。
 - 未写入手机号、邮箱、密码、证件号、银行卡、朋友姓名等敏感信息。
+- scenes/preferences-rules.md 追加液态玻璃改用 Liquid Glass UI 的开发规则（取代 Glisse 口径）、浮动玻璃栏须带磨砂底、三处空间晚间已换用同一套，以及追踪界面中文显示偏好（Muse 夜间同步）。
+- scenes/scheduled-tasks.md 追加截止日历邮件同步只查 Gmail（去掉 iCloud）、Muse Dash 重建成服务端版与全量刷新口径、Dash 去重规则与刷新超时保护（Muse 夜间同步）。
+- scenes/profile-school.md 追加管乐维修考试：2026-12-21 18:00–20:20，音乐南楼 105（Muse 夜间同步）。
+- scenes/device-tech.md 追加台湾地区 Apple ID 已可在 iPhone App Store 正常登录、首次核验已过，只用于 App Store 下载（Muse 夜间同步）。
+- 未写入手机号、邮箱、密码、证件号、银行卡、家庭住址、朋友姓名、币安金额与持仓等敏感信息。
