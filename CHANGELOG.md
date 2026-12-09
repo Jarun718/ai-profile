@@ -48,3 +48,9 @@
 ## 2026-12-09
 - scenes/shopping-gifts.md 追加招行万事达人民币 IC 借记卡（普卡）申请进展：已提交、待领卡；未写入网点地址、证件号、卡号等敏感信息。
 - 未写入手机号、邮箱、密码、证件号、银行卡号、家庭住址、朋友姓名等敏感信息。
+- scenes/shopping-gifts.md 追加招行万事达借记卡领卡结果：已领到并加进 Apple Pay（仅境外可用），人民币结算版与无年费口径（Muse 夜间同步）。
+- scenes/profile-school.md 追加校历与寒假窗口、基础和声考试暂定时间、寒假出国意向与护照办证口径（Muse 夜间同步）。
+- scenes/scheduled-tasks.md 追加聊天时顺手同步口径、Muse Dash 已删除（Muse 夜间同步）。
+- scenes/preferences-rules.md 追加三个空间液态玻璃跨层粘滞修复口径（Muse 夜间同步）。
+- scenes/device-tech.md 追加 Agent Reach 安装与 Muse 主动学习 skill 安装口径（Muse 夜间同步）。
+- 未写入手机号、邮箱、密码、证件号、银行卡号、家庭住址、朋友姓名、币安金额与持仓等敏感信息。
