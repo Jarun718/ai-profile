@@ -54,3 +54,7 @@
 - scenes/preferences-rules.md 追加三个空间液态玻璃跨层粘滞修复口径（Muse 夜间同步）。
 - scenes/device-tech.md 追加 Agent Reach 安装与 Muse 主动学习 skill 安装口径（Muse 夜间同步）。
 - 未写入手机号、邮箱、密码、证件号、银行卡号、家庭住址、朋友姓名、币安金额与持仓等敏感信息。
+
+## 2026-12-10
+- scenes/preferences-rules.md 追加 GitHub 记忆同步提交说明口径：不再附敏感信息清单备注，提交说明只列改动文件与内容。
+- scenes/profile-school.md 追加职业素养需求主题社会调查实践任务要求；截止时间、组员、选定单位待补充。
