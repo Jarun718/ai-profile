@@ -58,3 +58,6 @@
 ## 2026-12-10
 - scenes/preferences-rules.md 追加 GitHub 记忆同步提交说明口径：不再附敏感信息清单备注，提交说明只列改动文件与内容。
 - scenes/profile-school.md 追加职业素养需求主题社会调查实践任务要求；截止时间、组员、选定单位待补充。
+- scenes/shopping-gifts.md 追加招行万事达借记卡绑 PayPal 结果与 Apple ID 付款方式两次尝试未成（Muse 夜间同步）。
+- scenes/device-tech.md 追加另有一个地区为美国的独立 Apple ID、2026-12-10 加 PayPal 付款方式用的即该号（Muse 夜间同步）。
+- scenes/history-decisions.md 追加 Muse 满血套装安装已取消、不要再按覆盖口径重提（Muse 夜间同步）。
