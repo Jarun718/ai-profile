@@ -61,3 +61,10 @@
 - scenes/shopping-gifts.md 追加招行万事达借记卡绑 PayPal 结果与 Apple ID 付款方式两次尝试未成（Muse 夜间同步）。
 - scenes/device-tech.md 追加另有一个地区为美国的独立 Apple ID、2026-12-10 加 PayPal 付款方式用的即该号（Muse 夜间同步）。
 - scenes/history-decisions.md 追加 Muse 满血套装安装已取消、不要再按覆盖口径重提（Muse 夜间同步）。
+
+## 2026-12-11
+- scenes/work-parttime.md 追加 12-11 班次更正为 12:00–20:30 与撞期说明、下周 14/15/18/19 日有排班标记但时间待补充（Muse 夜间同步）。
+- scenes/profile-school.md 追加钢琴考试 12-23 12:00–13:00（地点待补充）、12-09 选讲会未去改去领卡（Muse 夜间同步）。
+- scenes/preferences-rules.md 追加截止日历按键底部不要阴影、已改平贴待手机确认（Muse 夜间同步）。
+- scenes/goals-health.md 追加本周健身三次中 12-08 未去、12-09 取消的执行结果（Muse 夜间同步）。
+- scenes/shopping-gifts.md 追加复联5 已购场次 12-16 17:40–20:11（座位、票价待补充）（Muse 夜间同步）。
