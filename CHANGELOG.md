@@ -68,3 +68,6 @@
 - scenes/preferences-rules.md 追加截止日历按键底部不要阴影、已改平贴待手机确认（Muse 夜间同步）。
 - scenes/goals-health.md 追加本周健身三次中 12-08 未去、12-09 取消的执行结果（Muse 夜间同步）。
 - scenes/shopping-gifts.md 追加复联5 已购场次 12-16 17:40–20:11（座位、票价待补充）（Muse 夜间同步）。
+
+## 2026-12-12
+- scenes/shopping-gifts.md 追加复联5 12-16 出发路线对比：公交地铁约 1 小时 20 分会错过开场，打车/自驾约 39 分钟、26.7 公里；晚高峰以实时路况为准。
