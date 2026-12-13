@@ -76,3 +76,5 @@
 
 ## 2026-12-13
 - scenes/preferences-rules.md 追加工具能力判断口径：订单、物流、连接器等请求先检索并尝试可用工具，确认查不到或无权限后再说明限制。
+- scenes/device-tech.md 追加币安通行密钥与支付宝 C2C 收款方式已添加、阿里云百炼语音识别使用与超额扣费口径、小耳 App 好用（Muse 夜间同步）。
+- scenes/scheduled-tasks.md 追加阿里云现金余额盯梢口径、DeepSeek 盯梢已取消（Muse 夜间同步）。
