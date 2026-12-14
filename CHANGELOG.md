@@ -78,3 +78,7 @@
 - scenes/preferences-rules.md 追加工具能力判断口径：订单、物流、连接器等请求先检索并尝试可用工具，确认查不到或无权限后再说明限制。
 - scenes/device-tech.md 追加币安通行密钥与支付宝 C2C 收款方式已添加、阿里云百炼语音识别使用与超额扣费口径、小耳 App 好用（Muse 夜间同步）。
 - scenes/scheduled-tasks.md 追加阿里云现金余额盯梢口径、DeepSeek 盯梢已取消（Muse 夜间同步）。
+
+## 2026-12-14
+- scenes/scheduled-tasks.md 追加 GitHub 同步准备阶段静默口径：21:50 准备任务不发过程消息，改动留给 22:00 推送。
+- scenes/scheduled-tasks.md、scenes/history-decisions.md 记录微信待办本地库提醒定时任务已取消，不再重建。
