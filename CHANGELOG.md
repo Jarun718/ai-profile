@@ -82,3 +82,6 @@
 ## 2026-12-14
 - scenes/scheduled-tasks.md 追加 GitHub 同步准备阶段静默口径：21:50 准备任务不发过程消息，改动留给 22:00 推送。
 - scenes/scheduled-tasks.md、scenes/history-decisions.md 记录微信待办本地库提醒定时任务已取消，不再重建。
+- scenes/work-parttime.md 追加本周瑞幸班次已确认（12-15、12-17、12-19 三班及休息时段，12-14、12-18 无班），取代红点待补充（Muse 夜间同步）。
+- scenes/profile-school.md 追加 12-15、12-16 全天公假参加思政课实践教学成果展演排练与演出（节目《我的爱人你可听见》）（Muse 夜间同步）。
+- scenes/shopping-gifts.md 追加 PayPal 已核实为中国区账户、绑不了美区 Apple ID，他已决定放弃此事（Muse 夜间同步）。
