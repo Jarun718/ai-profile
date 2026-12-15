@@ -85,3 +85,7 @@
 - scenes/work-parttime.md 追加本周瑞幸班次已确认（12-15、12-17、12-19 三班及休息时段，12-14、12-18 无班），取代红点待补充（Muse 夜间同步）。
 - scenes/profile-school.md 追加 12-15、12-16 全天公假参加思政课实践教学成果展演排练与演出（节目《我的爱人你可听见》）（Muse 夜间同步）。
 - scenes/shopping-gifts.md 追加 PayPal 已核实为中国区账户、绑不了美区 Apple ID，他已决定放弃此事（Muse 夜间同步）。
+
+## 2026-12-15
+- scenes/profile-school.md 追加班长交接口径纠正（本学期仍副班长、下学期才任班长）、下学期专业任选课意愿三门、钢琴考试需背谱穿正式装、五份班会纪要定版（Muse 夜间同步）。
+- scenes/work-parttime.md 追加瑞幸 11 月工资已到账 ¥805.50、与此前估算差额及算法待确认（Muse 夜间同步）。
