@@ -37,55 +37,12 @@
 - 未写入手机号、邮箱、密码、证件号、银行卡、支付与交易金额、朋友个人信息等敏感信息；台区 Apple ID 注册进行中、未确认完成，本次未入库。
 
 ## 2026-12-08
-- scenes/work-parttime.md 追加瑞幸门店仪容要求：上班不可美甲、不可涂指甲油（含透明护甲油）、不戴假指甲；来源为外部招聘资料，以所在门店店长要求为准。
+- scenes/device-tech.md 追加微信待办本地 SQLite 库口径：库路径在 `.wechat-agent-bridge/inbox.db`，完成状态直接改本机库、只读连接；电脑睡眠期间提醒暂停不补发。
+- scenes/scheduled-tasks.md 追加本地待办提醒 cron 口径：每小时读本机 inbox.db，与手机日历/提醒事项两套数据源；无标准 deadline 的待办不强行建日历事件。
+- scenes/work-parttime.md 追加瑞幸门店仪容口径：上班不可美甲、不可涂指甲油（含透明护甲油）、不戴假指甲；来源外部招聘信息，以店长要求为准。
 - 未写入手机号、邮箱、密码、证件号、银行卡、朋友姓名等敏感信息。
-- scenes/preferences-rules.md 追加液态玻璃改用 Liquid Glass UI 的开发规则（取代 Glisse 口径）、浮动玻璃栏须带磨砂底、三处空间晚间已换用同一套，以及追踪界面中文显示偏好（Muse 夜间同步）。
-- scenes/scheduled-tasks.md 追加截止日历邮件同步只查 Gmail（去掉 iCloud）、Muse Dash 重建成服务端版与全量刷新口径、Dash 去重规则与刷新超时保护（Muse 夜间同步）。
-- scenes/profile-school.md 追加管乐维修考试：2026-12-21 18:00–20:20，音乐南楼 105（Muse 夜间同步）。
-- scenes/device-tech.md 追加台湾地区 Apple ID 已可在 iPhone App Store 正常登录、首次核验已过，只用于 App Store 下载（Muse 夜间同步）。
-- 未写入手机号、邮箱、密码、证件号、银行卡、家庭住址、朋友姓名、币安金额与持仓等敏感信息。
 
-## 2026-12-09
-- scenes/shopping-gifts.md 追加招行万事达人民币 IC 借记卡（普卡）申请进展：已提交、待领卡；未写入网点地址、证件号、卡号等敏感信息。
-- 未写入手机号、邮箱、密码、证件号、银行卡号、家庭住址、朋友姓名等敏感信息。
-- scenes/shopping-gifts.md 追加招行万事达借记卡领卡结果：已领到并加进 Apple Pay（仅境外可用），人民币结算版与无年费口径（Muse 夜间同步）。
-- scenes/profile-school.md 追加校历与寒假窗口、基础和声考试暂定时间、寒假出国意向与护照办证口径（Muse 夜间同步）。
-- scenes/scheduled-tasks.md 追加聊天时顺手同步口径、Muse Dash 已删除（Muse 夜间同步）。
-- scenes/preferences-rules.md 追加三个空间液态玻璃跨层粘滞修复口径（Muse 夜间同步）。
-- scenes/device-tech.md 追加 Agent Reach 安装与 Muse 主动学习 skill 安装口径（Muse 夜间同步）。
-- 未写入手机号、邮箱、密码、证件号、银行卡号、家庭住址、朋友姓名、币安金额与持仓等敏感信息。
-
-## 2026-12-10
-- scenes/preferences-rules.md 追加 GitHub 记忆同步提交说明口径：不再附敏感信息清单备注，提交说明只列改动文件与内容。
-- scenes/profile-school.md 追加职业素养需求主题社会调查实践任务要求；截止时间、组员、选定单位待补充。
-- scenes/shopping-gifts.md 追加招行万事达借记卡绑 PayPal 结果与 Apple ID 付款方式两次尝试未成（Muse 夜间同步）。
-- scenes/device-tech.md 追加另有一个地区为美国的独立 Apple ID、2026-12-10 加 PayPal 付款方式用的即该号（Muse 夜间同步）。
-- scenes/history-decisions.md 追加 Muse 满血套装安装已取消、不要再按覆盖口径重提（Muse 夜间同步）。
-
-## 2026-12-11
-- scenes/work-parttime.md 追加 12-11 班次更正为 12:00–20:30 与撞期说明、下周 14/15/18/19 日有排班标记但时间待补充（Muse 夜间同步）。
-- scenes/profile-school.md 追加钢琴考试 12-23 12:00–13:00（地点待补充）、12-09 选讲会未去改去领卡（Muse 夜间同步）。
-- scenes/preferences-rules.md 追加截止日历按键底部不要阴影、已改平贴待手机确认（Muse 夜间同步）。
-- scenes/goals-health.md 追加本周健身三次中 12-08 未去、12-09 取消的执行结果（Muse 夜间同步）。
-- scenes/shopping-gifts.md 追加复联5 已购场次 12-16 17:40–20:11（座位、票价待补充）（Muse 夜间同步）。
-
-## 2026-12-12
-- scenes/shopping-gifts.md 追加复联5 12-16 出发路线对比：公交地铁约 1 小时 20 分会错过开场，打车/自驾约 39 分钟、26.7 公里；晚高峰以实时路况为准。
-- scenes/scheduled-tasks.md 追加仓库全文合集单次读取上限口径：单次约 30000 字，超长合集须分段提供（Muse 夜间同步）。
-- scenes/scheduled-tasks.md 删除仓库全文合集单次读取上限口径：用户指出该说法系临时提及，不作长期口径。
-
-## 2026-12-13
-- scenes/preferences-rules.md 追加工具能力判断口径：订单、物流、连接器等请求先检索并尝试可用工具，确认查不到或无权限后再说明限制。
-- scenes/device-tech.md 追加币安通行密钥与支付宝 C2C 收款方式已添加、阿里云百炼语音识别使用与超额扣费口径、小耳 App 好用（Muse 夜间同步）。
-- scenes/scheduled-tasks.md 追加阿里云现金余额盯梢口径、DeepSeek 盯梢已取消（Muse 夜间同步）。
-
-## 2026-12-14
-- scenes/scheduled-tasks.md 追加 GitHub 同步准备阶段静默口径：21:50 准备任务不发过程消息，改动留给 22:00 推送。
-- scenes/scheduled-tasks.md、scenes/history-decisions.md 记录微信待办本地库提醒定时任务已取消，不再重建。
-- scenes/work-parttime.md 追加本周瑞幸班次已确认（12-15、12-17、12-19 三班及休息时段，12-14、12-18 无班），取代红点待补充（Muse 夜间同步）。
-- scenes/profile-school.md 追加 12-15、12-16 全天公假参加思政课实践教学成果展演排练与演出（节目《我的爱人你可听见》）（Muse 夜间同步）。
-- scenes/shopping-gifts.md 追加 PayPal 已核实为中国区账户、绑不了美区 Apple ID，他已决定放弃此事（Muse 夜间同步）。
-
-## 2026-12-15
-- scenes/profile-school.md 追加班长交接口径纠正（本学期仍副班长、下学期才任班长）、下学期专业任选课意愿三门、钢琴考试需背谱穿正式装、五份班会纪要定版（Muse 夜间同步）。
-- scenes/work-parttime.md 追加瑞幸 11 月工资已到账 ¥805.50、与此前估算差额及算法待确认（Muse 夜间同步）。
+## 2026-12-16
+- scenes/scheduled-tasks.md 追加 GitHub 推送结果通知口径：推送完成后主动通知改动文件，无新内容时静默；准备阶段仍静默。
+- scenes/profile-school.md 追加劳动教育社会调查 PPT 已制作进展；单位、组员、实地访谈与问卷数据待补充。
+- scenes/shopping-gifts.md 追加睡眠耳机选购候选与倾向，下单状态待确认。
