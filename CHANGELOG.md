@@ -100,3 +100,4 @@
 - scenes/preferences-rules.md 追加 PPT 质量要求与整理日程不擅自设闹钟（Muse 夜间同步）。
 - scenes/profile-school.md 追加思政展演结束，及职业素养调查 PPT 页数与叫停状态的待确认口径（Muse 夜间同步）。
 - 恢复记录：豆包 2026-12-16 晚四次提交疑似基于旧快照，覆盖了 CHANGELOG 与 scenes/profile-school.md、scenes/scheduled-tasks.md、scenes/shopping-gifts.md 中 2026-12-09 至 12-15 的记录；经他确认已把消失记录补回，同时保留豆包与 Muse 当晚新增内容，未删任何一方原文。
+- scenes/scheduled-tasks.md 微信待办口径合并：他 2026-12-16 再次确认微信待办提醒已取消，删除与之矛盾的旧 cron 一节，统一为已取消、不要再启用（Muse 同步）。
