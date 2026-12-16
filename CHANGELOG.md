@@ -46,3 +46,5 @@
 - scenes/scheduled-tasks.md 追加 GitHub 推送结果通知口径：推送完成后主动通知改动文件，无新内容时静默；准备阶段仍静默。
 - scenes/profile-school.md 追加劳动教育社会调查 PPT 已制作进展；单位、组员、实地访谈与问卷数据待补充。
 - scenes/shopping-gifts.md 追加睡眠耳机选购候选与倾向，下单状态待确认。
+- scenes/preferences-rules.md 追加 PPT 质量要求与整理日程不擅自设闹钟（Muse 夜间同步）。
+- scenes/profile-school.md 追加思政展演结束，及职业素养调查 PPT 页数与叫停状态的待确认口径（Muse 夜间同步）。
