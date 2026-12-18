@@ -40,6 +40,7 @@
 - scenes/device-tech.md 追加微信待办本地 SQLite 库口径：库路径在 `.wechat-agent-bridge/inbox.db`，完成状态直接改本机库、只读连接；电脑睡眠期间提醒暂停不补发。
 - scenes/scheduled-tasks.md 追加本地待办提醒 cron 口径：每小时读本机 inbox.db，与手机日历/提醒事项两套数据源；无标准 deadline 的待办不强行建日历事件。
 - scenes/work-parttime.md 追加瑞幸门店仪容要求：上班不可美甲、不可涂指甲油（含透明护甲油）、不戴假指甲；来源为外部招聘资料，以所在门店店长要求为准。
+- scenes/work-parttime.md 追加瑞幸门店仪容口径：上班不可美甲、不可涂指甲油（含透明护甲油）、不戴假指甲；来源外部招聘信息，以店长要求为准。
 - 未写入手机号、邮箱、密码、证件号、银行卡、朋友姓名等敏感信息。
 - scenes/preferences-rules.md 追加液态玻璃改用 Liquid Glass UI 的开发规则（取代 Glisse 口径）、浮动玻璃栏须带磨砂底、三处空间晚间已换用同一套，以及追踪界面中文显示偏好（Muse 夜间同步）。
 - scenes/scheduled-tasks.md 追加截止日历邮件同步只查 Gmail（去掉 iCloud）、Muse Dash 重建成服务端版与全量刷新口径、Dash 去重规则与刷新超时保护（Muse 夜间同步）。
@@ -107,4 +108,6 @@
 - scenes/shopping-gifts.md 追加充电宝选购结果：本人决定先不买、未下单，硬条件不变，再买价格重核（Muse 夜间同步）。
 
 ## 2026-12-18
-- 周五仓库体检直接优化：PROJECTS.md 瑞幸带训逐版班次表压缩为现状加指针（明细以 scenes/work-parttime.md 为准）、风扇异响改指针、VIctory 旧版本条目合并；scenes/scheduled-tasks.md 删除已过期的一次性四级准考证提醒节、Muse Dash 已删除口径合并；scenes/preferences-rules.md Glisse 旧口径改取代指针；scenes/shopping-gifts.md 删除已被领卡结果取代的办卡意向、PayPal 旧尝试合并为取代指针、复联5 一次性观影信息合并；CHANGELOG.md 删除 12-08 重复的门店仪容记录一条。
+- scenes/profile-school.md 追加考试周四场日程（管乐维修、室内乐、钢琴、乐团）、钢琴考试两条重叠记录待确认口径，以及钢琴、乐团两场提前 15 分钟提醒已在手机系统日历设置。
+- scenes/preferences-rules.md 追加独立审视、自主执行（含四条例外）、禁用 AI 套话、可复制文案须带全信息、界面全中文（2026-12-18 他定，Muse 夜间同步）。
+- scenes/profile-school.md 追加钢琴课堂笔记已搞完、劳动教育笔记七章分条版待誊且 12-23 先上的那节交（Muse 夜间同步）。
