@@ -126,3 +126,5 @@
 ## 2026-12-21
 - scenes/device-tech.md 追加 X/Twitter 免登录读帖工具 muse-xkit：仓库与定位、本机安装路径与 CLI 入口、本机实测可用/不可用通道、云电脑机房 IP 与 x.com 直连不通的网络事实。
 - scenes/scheduled-tasks.md 更新 GitHub 记忆同步豆包侧时间：准备 21:50→21:40、推送 22:00→21:50；旧时间口径标注已被取代。
+- scenes/profile-school.md 追加 12-22 班会、专业主课曲目《梁山伯与祝英台》背谱要求与状态、中国音乐史一页背诵清单已整理（Muse 夜间同步）。
+- scenes/scheduled-tasks.md 追加日历同步 12-21 恢复、阿里云余额盯梢登录仍失效待更新（Muse 夜间同步）。
