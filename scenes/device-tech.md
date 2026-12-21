@@ -47,3 +47,9 @@
 - 币安账户更新（据币安邮件）：已成功添加支付宝作为 C2C 收款方式，并已添加一个通行密钥（passkey），可用通行密钥登录账户或提现资产；双重验证、防钓鱼码、提现白名单等其余安全项状态未再核实，待确认。
 - 阿里云百炼在使用中：唯一用过的模型是语音识别 qwen-audio-3.1-asr-flash，有免费额度（到期日 2027-03-12）；他决定不开启“用完即停”，免费额度超额后直接从现金余额扣费。
 - 小耳 App（2026-12-13 他刚下载）：他觉得非常好用；该 App 靠 Apple Watch 全天录音、喊“小耳小耳”记事和定提醒、并整理待办。
+
+## X/Twitter 免登录读帖工具 muse-xkit（2026-12-21 装好）
+- 仓库 github.com/Jonnyhlkw/muse-xkit，纯 Python 标准库、零第三方依赖，可作 CLI、Agent skill 或 MCP server；只读、不登录、不发帖，免账号/cookie/API key。
+- 本机安装路径：`~/workspace/custom-skills/muse-xkit`；CLI 入口 `scripts/xkit.py`；`status` 查通道死活，`read <帖子链接>` 读帖与评论。
+- 本机实测通道（2026-12-21）：FxEmbed 读帖/评论/时间线/资料、Nitter 搜索、Exa 语义搜索、趋势榜（tweets24、getdaytrends）可用；DDG、Startpage、Tavily、You 因国内云主机出口被挡或限流不可用；SearXNG、RSSHub、Grok、Weir 未配置；未装 Tor，搜索腿走直连。
+- 本机网络事实：云电脑公网 IP 属阿里云北京机房（hosting），非家庭宽带、非本人真实位置；x.com 浏览器直连 30 秒超时不通；读帖走上述第三方镜像/搜索通道，不直连 X。
