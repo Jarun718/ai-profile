@@ -136,3 +136,8 @@
 - scenes/preferences-rules.md 追加液态玻璃标准更换为 Glass-HQ clear、四个空间底层重构交付、不加人为描边与静止分开按下才粘连细则、热点看板筛选托盘 regular 磨砂与下滑隐藏上滑出现、技能与项目管理器删除按钮新规矩与清单降到 109 项（Muse 夜间同步）。
 - scenes/profile-school.md 追加劳动教育教材确认与 96 条知识点按目录整理口径、课内实践二第三组表格完成与专业构成改对（Muse 夜间同步）。
 - scenes/scheduled-tasks.md 追加技能管理器删除请求每小时自动归档口径、日历同步截至当晚仍未恢复（Muse 夜间同步）。
+
+## 2026-12-24
+- scenes/profile-school.md 追加 12-27 俄语考试条目口径待确认（仅见于未完全同步日历缓存、未经本人确认，与此前条目已全删口径不一致，两边保留）、中国音乐史听辨 10 首曲目与考点 Word 已交付（Muse 夜间同步）。
+- scenes/device-tech.md 追加 GestaltX 开 Siri AI 进展（决定立即开始、爱思自签装上但 App Group 权限被剥、系统修改未进行、下一步改签）、iOS 自签用爱思的习惯、电脑端 FlClash 分流脚本已生效（Muse 夜间同步）。
+- scenes/music-creation.md 追加谱面转音频须逐音核时值与连音的规矩及上低音萨克斯修正版交付状态（Muse 夜间同步）。

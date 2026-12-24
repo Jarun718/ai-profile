@@ -53,3 +53,8 @@
 - 本机安装路径：`~/workspace/custom-skills/muse-xkit`；CLI 入口 `scripts/xkit.py`；`status` 查通道死活，`read <帖子链接>` 读帖与评论。
 - 本机实测通道（2026-12-21）：FxEmbed 读帖/评论/时间线/资料、Nitter 搜索、Exa 语义搜索、趋势榜（tweets24、getdaytrends）可用；DDG、Startpage、Tavily、You 因国内云主机出口被挡或限流不可用；SearXNG、RSSHub、Grok、Weir 未配置；未装 Tor，搜索腿走直连。
 - 本机网络事实：云电脑公网 IP 属阿里云北京机房（hosting），非家庭宽带、非本人真实位置；x.com 浏览器直连 30 秒超时不通；读帖走上述第三方镜像/搜索通道，不直连 X。
+
+## 2026-12-24 更新
+- GestaltX 开 Siri AI（2026-12-24 他决定立即开始，未采纳考完再搞的建议）：想用 GestaltX 改地区标记、保留国行 CH/A，启用 Siri AI“玻璃球”界面与 ChatGPT 扩展。他的 iPhone 17 Pro Max 为国行 CH/A、iOS 27.3.1（截图确认）。他说整机备份已完成，原始配置 plist 是否已单独导出待确认；已用爱思自签装上 GestaltX、界面显示系统受支持，但读取 MobileGestalt 失败、“智能”页灰色点不了，判断为爱思自签剥掉了 App Group 权限，地区标记等系统修改尚未进行。下一步需改用 AltStore/SideStore 重签以保留 App Group，是否已改签待确认；手机 Shadowrocket 配置里截至当天下午检查尚无 Siri AI 分流规则（Muse 夜间同步）。
+- iOS 自签习惯（2026-12-24 他说明）：他自签应用用爱思；需要 App Group 等特殊权限的应用，爱思自签可能剥掉权限，须改用 AltStore/SideStore 或先注入权限再签（Muse 夜间同步）。
+- 电脑端 FlClash 分流（2026-12-24 下午已生效）：他的电脑版 FlClash（v0.9 系）没有旧版“覆写”入口，须走“脚本”扩展；已把手机 Shadowrocket 的分组与规则转成 FlClash 脚本（24 个策略组、34 个规则集，转换时统一组名大小写、补了 PROXY 组，FINAL 兜底未转），他粘贴应用后截图验证代理分组出现、常用站点命中对应分组，订阅更新后脚本会自动重跑。电脑端改分流只影响电脑，手机端规则仍须在 Shadowrocket 里加（Muse 夜间同步）。
