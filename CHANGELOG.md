@@ -141,3 +141,6 @@
 - scenes/profile-school.md 追加 12-27 俄语考试条目口径待确认（仅见于未完全同步日历缓存、未经本人确认，与此前条目已全删口径不一致，两边保留）、中国音乐史听辨 10 首曲目与考点 Word 已交付（Muse 夜间同步）。
 - scenes/device-tech.md 追加 GestaltX 开 Siri AI 进展（决定立即开始、爱思自签装上但 App Group 权限被剥、系统修改未进行、下一步改签）、iOS 自签用爱思的习惯、电脑端 FlClash 分流脚本已生效（Muse 夜间同步）。
 - scenes/music-creation.md 追加谱面转音频须逐音核时值与连音的规矩及上低音萨克斯修正版交付状态（Muse 夜间同步）。
+
+## 2026-12-25
+- 周五仓库体检直接优化：PROJECTS.md 瑞幸正式时薪过期口径改指针、Dan Koe 过期日期删减；scenes/preferences-rules.md 减肥红线加 2026-12-07 固定锚点取代指针、液态玻璃旧两条口径压缩为指针（现行标准为 2026-12-23 Glass-HQ clear）；scenes/scheduled-tasks.md 豆包准备/推送时间按 2026-12-21 新分工修正为 21:40/21:50。
