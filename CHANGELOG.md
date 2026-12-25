@@ -144,3 +144,4 @@
 
 ## 2026-12-25
 - 周五仓库体检直接优化：PROJECTS.md 瑞幸正式时薪过期口径改指针、Dan Koe 过期日期删减；scenes/preferences-rules.md 减肥红线加 2026-12-07 固定锚点取代指针、液态玻璃旧两条口径压缩为指针（现行标准为 2026-12-23 Glass-HQ clear）；scenes/scheduled-tasks.md 豆包准备/推送时间按 2026-12-21 新分工修正为 21:40/21:50。
+- scenes/profile-school.md 追加 2027 年 3 月 NCRE 计算机二级报名口径：报考 (67) WPS Office 高级应用与设计、考点 340139 安徽职业技术大学；提交审核与缴费状态待确认；附报名、缴费、准考证时间节点。
