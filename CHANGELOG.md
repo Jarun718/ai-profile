@@ -146,3 +146,8 @@
 - 周五仓库体检直接优化：PROJECTS.md 瑞幸正式时薪过期口径改指针、Dan Koe 过期日期删减；scenes/preferences-rules.md 减肥红线加 2026-12-07 固定锚点取代指针、液态玻璃旧两条口径压缩为指针（现行标准为 2026-12-23 Glass-HQ clear）；scenes/scheduled-tasks.md 豆包准备/推送时间按 2026-12-21 新分工修正为 21:40/21:50。
 - scenes/profile-school.md 追加 2027 年 3 月 NCRE 计算机二级报名口径：报考 (67) WPS Office 高级应用与设计、考点 340139 安徽职业技术大学；提交审核与缴费状态待确认；附报名、缴费、准考证时间节点。
 - scenes/profile-school.md 追加计算机二级报名已核实状态（待审核、全未支付 80 元、云端盯梢查不到）与马克思主义基本原理考试时间地点（2027-01-14 13:30–14:40，崇德楼 622）；scenes/device-tech.md 追加 GestaltX 开 Siri AI 已叫停、抖音 CLI 已归档；scenes/scheduled-tasks.md 追加计算机二级审核盯梢限制、日历同步与阿里云余额盯梢截至 12-25 仍未恢复（Muse 夜间同步）。
+## 2026-12-26
+- scenes/profile-school.md 追加计算机二级审核已通过且报名费已交、云端盯梢已停，俄语考试条目实拉确认在手机日历但是否本人考试仍待确认，班级事务处理方式与微信群发言口吻（Muse 夜间同步）。
+- scenes/device-tech.md 追加电脑端 FlClash 定版与策略组精简（DNS、虚拟网卡不开、节点分工、脚本测速与不预设默认、删七组改走 PROXY）、微软账号地区改美国与 Windows 桌面版自启动/托盘诉求、更新管理室与 X 调查方法（xkit 优先加浏览器兜底、Grok 腿禁用）（Muse 夜间同步）。
+- scenes/preferences-rules.md 追加空间按钮规范纠正（保留液态玻璃只去括号描边、四空间已改、管理室底部 tab 栏、截止日历顶栏磨砂）、技能与项目管理器空间已删、操作他电脑要批量少截图（Muse 夜间同步）。
+- scenes/scheduled-tasks.md 追加计算机二级盯梢已停、技能管理器删除检查已停、更新管理室每日调查与周日回看已启用、日历同步 01:08 恢复后又离线、阿里云余额仍未读到（Muse 夜间同步）。
