@@ -1,8 +1,7 @@
 # 设备、网络与技术排障
 
 ## 设备与软件
-- Windows：JARUN-ROG（ROG 游戏本，保修内）；手机与平板见 profile-school.md。
-- 日历用 iPhone 自带日历；不用 Google 日历。
+- 设备清单（手机、平板、手表、Windows）详见 scenes/profile-school.md。
 - iPhone 代理：Shadowrocket，自定义配置；6 个香港节点分组，自动测速选最低延迟，url-test 只看延迟。按需连接：打开需要梯子的 App 时才自动连，断开靠手动或睡眠时断开。
 - 抖音 CLI 已归档，要用先恢复；实测只有账号、作品、收藏三组命令，没有评论、搜索、AI 分身，不要按宣传口径声称。
 
